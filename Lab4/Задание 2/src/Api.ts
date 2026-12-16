@@ -68,7 +68,7 @@ export class Api {
     async baseFetch<T>(
         url: string,
         method: 'GET' | 'POST' | 'PATCH' | 'PUT' | 'DELETE' = 'GET',
-        body?: Record<string, unknown>
+        body?: object
     ): Promise<T> {
         const fetchParams: RequestInit = { method };
 
